@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiPiaget", "ApiPiaget\ApiPiaget.csproj", "{7A91E0BC-802E-4B61-9E4C-83A358DD7EDF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{0E509B3F-5891-4494-9BC1-1B92BC6DCC96}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A91E0BC-802E-4B61-9E4C-83A358DD7EDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A91E0BC-802E-4B61-9E4C-83A358DD7EDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A91E0BC-802E-4B61-9E4C-83A358DD7EDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A91E0BC-802E-4B61-9E4C-83A358DD7EDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E509B3F-5891-4494-9BC1-1B92BC6DCC96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E509B3F-5891-4494-9BC1-1B92BC6DCC96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E509B3F-5891-4494-9BC1-1B92BC6DCC96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E509B3F-5891-4494-9BC1-1B92BC6DCC96}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE3F52C2-BE7D-446E-AD76-949FE1558534}
+	EndGlobalSection
+EndGlobal
